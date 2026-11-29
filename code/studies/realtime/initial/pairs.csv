@@ -1,0 +1,13 @@
+context,exact_start,max_initial_displacement,calls_dense,calls_event,deaths_dense,deaths_event,wins_dense,wins_event,wins_script,deaths_script,more_losses,new_failure,same_outcome_and_squad_losses
+eval_029,True,0.0,4,4,0,0,1,1,1,0,False,False,True
+eval_025,True,0.0,8,9,2,2,1,1,1,1,False,False,True
+eval_033,True,0.0,7,8,1,1,1,1,1,1,False,False,True
+eval_041,True,0.0,8,8,3,1,0,1,1,1,False,False,False
+eval_001,True,0.0,8,8,2,1,1,1,1,2,False,False,False
+eval_005,True,0.0,21,19,0,0,0,0,0,3,False,False,True
+eval_037,True,0.0,8,8,2,2,1,1,1,0,False,False,True
+eval_009,True,0.0,20,20,0,0,0,0,1,2,False,False,True
+eval_017,True,0.0,20,20,0,0,0,0,1,2,False,False,True
+eval_045,True,0.0,5,6,0,0,1,1,1,0,False,False,True
+eval_013,True,0.0,20,8,0,0,0,1,1,0,False,False,False
+eval_021,True,0.0,6,7,0,1,1,1,1,0,True,False,False

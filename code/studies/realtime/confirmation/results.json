@@ -1,0 +1,165 @@
+{
+  "arms": {
+    "dense": {
+      "completed": 23,
+      "missing_outcomes": 1,
+      "opening_calls": 94,
+      "opening_tokens": 125560,
+      "intact_openings": 24,
+      "losses_range": [
+        13,
+        16
+      ],
+      "failures_range": [
+        14,
+        15
+      ]
+    },
+    "event": {
+      "completed": 24,
+      "missing_outcomes": 0,
+      "opening_calls": 83,
+      "opening_tokens": 109270,
+      "intact_openings": 24,
+      "losses_range": [
+        14,
+        14
+      ],
+      "failures_range": [
+        15,
+        15
+      ]
+    },
+    "script": {
+      "completed": 24,
+      "missing_outcomes": 0,
+      "opening_calls": 0,
+      "opening_tokens": 0,
+      "intact_openings": 24,
+      "losses_range": [
+        22,
+        22
+      ],
+      "failures_range": [
+        6,
+        6
+      ]
+    }
+  },
+  "opening_reduction_pct": 11.7,
+  "opening_token_reduction_pct": 12.97,
+  "opening_changes": {
+    "same": 18,
+    "fewer": 6
+  },
+  "intact_pairs": 24,
+  "intact_opening_calls": {
+    "frequent": 94,
+    "event": 83
+  },
+  "model_pairs": 23,
+  "three_arm_sets": 23,
+  "loss_changes": {
+    "same": 20,
+    "fewer": 1,
+    "more": 2,
+    "missing": 1
+  },
+  "failure_changes": {
+    "fewer": 2,
+    "same": 19,
+    "more": 2,
+    "missing": 1
+  },
+  "worse_on_either": 3,
+  "worse_on_both": 1,
+  "either_squad_lost_more": 2,
+  "strict_no_pair_worse": false,
+  "aggregate_no_worse": null,
+  "matched_model_totals": {
+    "frequent": {
+      "opening": 90,
+      "all_calls": 313,
+      "losses": 13,
+      "failures": 14
+    },
+    "event": {
+      "opening": 81,
+      "all_calls": 291,
+      "losses": 14,
+      "failures": 14
+    }
+  },
+  "matched_whole_game_reduction_pct": 7.03,
+  "opening_by_geometry": {
+    "0": [
+      8,
+      6
+    ],
+    "1": [
+      8,
+      8
+    ],
+    "2": [
+      6,
+      6
+    ],
+    "3": [
+      8,
+      6
+    ],
+    "4": [
+      8,
+      8
+    ],
+    "5": [
+      8,
+      8
+    ],
+    "6": [
+      8,
+      8
+    ],
+    "7": [
+      8,
+      7
+    ],
+    "8": [
+      8,
+      8
+    ],
+    "9": [
+      8,
+      6
+    ],
+    "10": [
+      8,
+      4
+    ],
+    "11": [
+      8,
+      8
+    ]
+  },
+  "leave_one_geometry_out_pct": [
+    8.14,
+    12.79
+  ],
+  "opening_by_session": {
+    "1": {
+      "setups": 14,
+      "frequent": 54,
+      "event": 47
+    },
+    "1,2": {
+      "setups": 1,
+      "frequent": 4,
+      "event": 2
+    },
+    "2": {
+      "setups": 9,
+      "frequent": 36,
+      "event": 34
+    }
+  }
+}

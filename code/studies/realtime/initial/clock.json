@@ -1,0 +1,389 @@
+{
+  "status": "game_time_limit",
+  "policy": "scripted",
+  "interface": "index",
+  "realtime": true,
+  "policies": [
+    "focus_fire",
+    "focus_fire"
+  ],
+  "scenario_version": "cooperative_squads_v1",
+  "behavior_profiles": [
+    "balanced",
+    "balanced"
+  ],
+  "scheduling": "Independent completion-driven policy dispatch",
+  "schedule": "independent",
+  "ollama_parallel": null,
+  "scheduler_stats": {
+    "requests_started_per_player": [
+      49,
+      49
+    ],
+    "responses_per_player": [
+      49,
+      49
+    ],
+    "responses_discarded_before_dispatch": [
+      0,
+      1
+    ],
+    "consecutive_model_errors_at_stop": [
+      0,
+      0
+    ],
+    "budget_exhausted_player": null,
+    "max_in_flight_per_player": 1,
+    "poll_seconds": 1.0,
+    "initial_player_order": [
+      1,
+      2
+    ]
+  },
+  "decision_calls": 98,
+  "decisions_per_player": [
+    49,
+    49
+  ],
+  "model_response_errors": 0,
+  "responses_discarded_before_dispatch": [
+    0,
+    1
+  ],
+  "responses_discarded_before_dispatch_after_terminal": [
+    0,
+    1
+  ],
+  "worker_result": {
+    "type": "closed",
+    "engine_match_result": "Not adjudicated: native bases are preserved",
+    "realtime": true,
+    "observations_per_player": 99,
+    "actions_submitted_including_setup": [
+      46,
+      42
+    ],
+    "accepted_policy_commands": [
+      46,
+      42
+    ],
+    "accepted_vlm_commands": [
+      0,
+      0
+    ],
+    "policy_decisions_received": [
+      49,
+      48
+    ],
+    "accepted_policy_decisions": [
+      45,
+      41
+    ],
+    "accepted_vlm_decisions": [
+      0,
+      0
+    ],
+    "accepted_exact_vlm_decisions": [
+      0,
+      0
+    ],
+    "accepted_pruned_vlm_decisions": [
+      0,
+      0
+    ],
+    "discarded_policy_decisions": [
+      2,
+      1
+    ],
+    "discarded_after_terminal": [
+      1,
+      0
+    ],
+    "continued_policy_decisions": [
+      2,
+      6
+    ],
+    "decision_count_scope": "Received decisions only; accepted includes explicitly recorded removal of confirmed-dead own actors; discarded includes fallbacks and partial native rejection",
+    "replay": {
+      "file": "match.SC2Replay",
+      "bytes": 9406,
+      "sha256": "be31cf0c5004e5b2caeb4a54dfbe82e32df52587d95a501a65e9abebeeb615dc"
+    },
+    "replay_error": null,
+    "cooperative_outcome": {
+      "kind": "game_time_limit",
+      "winner": null,
+      "alive": [
+        2,
+        1
+      ],
+      "alive_by_agent": [
+        2,
+        1
+      ],
+      "enemy_remaining_upper_bound": 3,
+      "enemy_confirmed_dead": 0,
+      "termination": false,
+      "truncation": true
+    },
+    "scenario": "cooperative_2_plus_1_vs_3",
+    "logical_controller_native_players": [
+      1,
+      1
+    ],
+    "native_opponent": {
+      "type": "Computer",
+      "difficulty": "Easy",
+      "build": "Rush"
+    },
+    "enemy_action_commands_sent": 0,
+    "host_received_monotonic": 748992.23502675
+  },
+  "clock_check": {
+    "requested_idle_wall_seconds": 0.7,
+    "wall_seconds": 0.8280700829345733,
+    "before_loops": [
+      11,
+      11
+    ],
+    "after_loops": [
+      30,
+      30
+    ]
+  },
+  "final_state": {
+    "type": "state",
+    "index": 98,
+    "players": [
+      {
+        "game_loop": 571,
+        "units": [
+          {
+            "id": "f1",
+            "tag": 4330618881,
+            "side": "friendly",
+            "health": 45.0,
+            "health_max": 45.0,
+            "x": 46.009620666503906,
+            "y": 41.44837188720703
+          },
+          {
+            "id": "f2",
+            "tag": 4330881025,
+            "side": "friendly",
+            "health": 30.0,
+            "health_max": 45.0,
+            "x": 46.722511291503906,
+            "y": 42.53137969970703
+          }
+        ],
+        "bounds": [
+          12,
+          10,
+          76,
+          74
+        ],
+        "outcome": null,
+        "dead_tags": [],
+        "metadata": {
+          "player_id": 1,
+          "native_player_id": 1,
+          "scenario": "cooperative",
+          "rgb_source": "SC2 native render; same team camera for both logical agents",
+          "camera_mode": "fixed",
+          "camera_world": [
+            44.0,
+            42.0
+          ],
+          "fog_disabled": false,
+          "visibility": "Shared native team vision; not per-squad sensing",
+          "allied_units": [
+            {
+              "id": "a1",
+              "health": 15.0,
+              "health_max": 45.0,
+              "x": 44.05078125,
+              "y": 41.820213317871094,
+              "commandable": false
+            }
+          ],
+          "policy_scope": "Own assigned squad only; allied_units cannot be commanded",
+          "own_orders": {
+            "f2": [
+              {
+                "ability_id": 16,
+                "target_id": null,
+                "x": 47.6591796875,
+                "y": 42.522216796875
+              }
+            ],
+            "f1": [
+              {
+                "ability_id": 16,
+                "target_id": null,
+                "x": 46.9462890625,
+                "y": 41.439208984375
+              }
+            ]
+          },
+          "task": {
+            "objective": "Work with the allied squad to defeat the opposing Computer/Easy Marine squad",
+            "public_rally_point": [
+              44.0,
+              42.0
+            ],
+            "visibility": "Only currently visible enemies; absence is not elimination",
+            "scope": "Both controllers share team victory; native bases are outside this tactical task"
+          }
+        },
+        "coordinates": "SC2 world coordinates; x increases right, y increases up",
+        "frame": "p1_0098.png",
+        "frame_sha256": "91478c6ee1a01b1d81c32b4eb1ba044bc527112cb81b2cf69c0cdd9d76c23527",
+        "native_player_id": 1,
+        "logical_controller_id": 1
+      },
+      {
+        "game_loop": 571,
+        "units": [
+          {
+            "id": "f1",
+            "tag": 4331143169,
+            "side": "friendly",
+            "health": 15.0,
+            "health_max": 45.0,
+            "x": 44.05078125,
+            "y": 41.820213317871094
+          }
+        ],
+        "bounds": [
+          12,
+          10,
+          76,
+          74
+        ],
+        "outcome": null,
+        "dead_tags": [],
+        "metadata": {
+          "player_id": 2,
+          "native_player_id": 1,
+          "scenario": "cooperative",
+          "rgb_source": "SC2 native render; same team camera for both logical agents",
+          "camera_mode": "fixed",
+          "camera_world": [
+            44.0,
+            42.0
+          ],
+          "fog_disabled": false,
+          "visibility": "Shared native team vision; not per-squad sensing",
+          "allied_units": [
+            {
+              "id": "a1",
+              "health": 45.0,
+              "health_max": 45.0,
+              "x": 46.009620666503906,
+              "y": 41.44837188720703,
+              "commandable": false
+            },
+            {
+              "id": "a2",
+              "health": 30.0,
+              "health_max": 45.0,
+              "x": 46.722511291503906,
+              "y": 42.53137969970703,
+              "commandable": false
+            }
+          ],
+          "policy_scope": "Own assigned squad only; allied_units cannot be commanded",
+          "own_orders": {
+            "f1": [
+              {
+                "ability_id": 16,
+                "target_id": null,
+                "x": 44.05078125,
+                "y": 40.227783203125
+              }
+            ]
+          },
+          "task": {
+            "objective": "Work with the allied squad to defeat the opposing Computer/Easy Marine squad",
+            "public_rally_point": [
+              44.0,
+              42.0
+            ],
+            "visibility": "Only currently visible enemies; absence is not elimination",
+            "scope": "Both controllers share team victory; native bases are outside this tactical task"
+          }
+        },
+        "coordinates": "SC2 world coordinates; x increases right, y increases up",
+        "frame": "p2_0098.png",
+        "frame_sha256": "91478c6ee1a01b1d81c32b4eb1ba044bc527112cb81b2cf69c0cdd9d76c23527",
+        "native_player_id": 1,
+        "logical_controller_id": 2
+      }
+    ],
+    "terminal": {
+      "kind": "game_time_limit",
+      "winner": null,
+      "alive": [
+        2,
+        1
+      ],
+      "alive_by_agent": [
+        2,
+        1
+      ],
+      "enemy_remaining_upper_bound": 3,
+      "enemy_confirmed_dead": 0,
+      "termination": false,
+      "truncation": true
+    },
+    "scenario": "cooperative",
+    "wall_since_setup": 25.636402268999998,
+    "executed_action_loops": [
+      [
+        564,
+        564,
+        564
+      ]
+    ],
+    "action_errors": [
+      []
+    ],
+    "dispatch_results": [
+      {
+        "player_id": 1,
+        "request_id": "p1_q0048",
+        "requested": {
+          "actions": [
+            {
+              "action": "MOVE",
+              "unit_ids": [
+                "f1",
+                "f2"
+              ],
+              "target_id": null,
+              "x": 40.85782241821289,
+              "y": 42.01039123535156
+            }
+          ],
+          "reason": "Move the squad to (40.86, 42.01)"
+        },
+        "source_loop": 561,
+        "origin": "focus_fire",
+        "status": "discarded_after_terminal",
+        "accepted_commands": 0,
+        "submitted_commands": 0
+      }
+    ],
+    "host_received_monotonic": 748992.089550041
+  },
+  "policy_phase_wall_seconds": 24.737933457945473,
+  "total_wall_seconds": 58.795157541986555,
+  "vm_started_by_runner": true,
+  "vm_stopped_by_runner": true,
+  "server_stopped": true,
+  "cleanup_errors": [],
+  "game_process_stopped": true,
+  "model_digest": null,
+  "outcome_scope": "Tactical roster elimination; native bases remain outside the result."
+}

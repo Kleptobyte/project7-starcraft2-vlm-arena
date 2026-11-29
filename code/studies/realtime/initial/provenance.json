@@ -1,0 +1,72 @@
+{
+  "plan_sha256": "cfa9094ddf4d8617aaea0e8a11738f01144a98b15c17b5a8d68ef55dacab204e",
+  "protocol_sha256": "738c72f803b9240f595db0103020cee063592eab8fa3537a21516fcc6a86ac0c",
+  "native_image_id": "sha256:a8c13ef29607f84f4bb9fe2e34995e1e11260af8bca2b04ee21fd3ac00b266f3",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "source_sha256": {
+    "__init__.py": "30317e256e09b0d98a04f51498ea08f881ffc3cc4c476895b47f2ca909f8f3d6",
+    "analyze_budget.py": "8fa7510bf506529cd5a62b136539d92b949c89b41a901e1d53d89e9d8ad9cb7b",
+    "audit_budget.py": "35046168332ce13d00df09fcedafad74c2f3f716e502b05c97c7370fd9f1c11a",
+    "budget_checks.py": "f1d501ad40ff78c22b914c4fc6773f9a6702c425bac7a9f326afe9435bb7d4ec",
+    "contracts.py": "e276c43abf8925c2224a8720ff02070b2a4e10f712d836979c7d8f66910b2360",
+    "cooperative_worker.py": "01f03a668c3224c0cbdf5925a47f43828fe9914f54e6f1be4e09ff619f940308",
+    "live_budget.py": "87b59e865e0880dfa8b15796c372e99fd1f5df7fb29fae1c288b4b38d18313dc",
+    "live_map.py": "b71d559c8b624de1e14540304c2fadf9f9f4a19ef346f7b0e7550d5474d34a0b",
+    "live_worker.py": "be678f97a6a4b96eea257262ced2b8e411a3ad124e270c741c78b5a6d5319548",
+    "persistent_executor.py": "bdcd58bf6604ded75a1a74a43d64091a24977c3c773ef3b1a05b56fa53e235fd",
+    "policies.py": "fcc9be1de648b032575dad0d42f2c49f080a501ded50e176ba27b5bf30a9d38c",
+    "process_supervision.py": "1aa68a915352b556e508767e2243b75ce553e14d08b361e86c8894af093fd4db",
+    "query_schedule.py": "76a336209852d2a48637d435ed320518bdb69da4aeb77ae7d2827f11e98fb6b7",
+    "render_budget.py": "1d0eb4c691464bb9a5570298f2e6c1e3e6bf054d863d4a96cdb3dde03d4b32d6",
+    "rl_env.py": "3e373cb081fae1097889a41d82e404ecbd22ad47a905589280716240ade83b29",
+    "run_budget.py": "147747a2b83788a242628db20241b05aad1d6fde63cbe1e8afd413009d2b9b3a",
+    "run_match.py": "ca6937f5bc04853e9367de2cb3bdf192e94bbb2130583f8fd35d7826532c43ec",
+    "run_rl_smoke.py": "1b11730f03d774aad6485d1b0a44b7e4d55a5848965086c22eaa423a1666803d",
+    "runtime.py": "b8583d87a785e87a7328e98285388bebc82bce4c2dceb16a4f7291658aaf40a7",
+    "worker.py": "c92b6cd1f48320e056e8a0ff1c6ebf94b4b5c83c1b1bf409b3a790f2e238442a"
+  },
+  "artifact_index_sha256": "60247c07d1b6dbf4513d2a50b08f08a7ddb41c8f469f1f66d30e9b875231a0e9",
+  "opening_recount_sha256": "db14c13da04531c37231cf6e3b45711e837f7e2e16e8c9744b9ad2d496c3d73a",
+  "campaign": {
+    "status": "complete",
+    "qualification_passed": true,
+    "finished_utc": "2026-11-18T14:57:59.385839+00:00",
+    "attempted": 39,
+    "completed": 39,
+    "failure": null,
+    "cleanup_errors": [],
+    "vm_stopped_by_runner": true,
+    "owned_server_stopped": true,
+    "wall_seconds": 1249.4862905000336
+  },
+  "qualification": {
+    "passed": true,
+    "gates": {
+      "three_games": true,
+      "observed_clock_inside_both_methods": true,
+      "responses_and_tokens": true,
+      "native_accepted_model_intent": true,
+      "native_accepted_script_intent": true
+    },
+    "utc": "2026-11-18T14:38:59.455869+00:00"
+  },
+  "clock_check": {
+    "requested_idle_wall_seconds": 0.7,
+    "wall_seconds": 0.8280700829345733,
+    "before_loops": [
+      11,
+      11
+    ],
+    "after_loops": [
+      30,
+      30
+    ]
+  },
+  "clock_check_source_sha256": "1bc59f1cc8e415afa6fb15e67859ea3988a04d3af43cf9341df1c789d373160d",
+  "tables_sha256": {
+    "games.csv": "1b9f7a01d6a3be30d7a337e13f376db21a546038a1a9a9dcc28ad63bd88c7026",
+    "pairs.csv": "98b39ec7483faa9ab3fb1bee19ec95c34431baec4e9b03b25583c6d383649e01",
+    "responses.csv": "366d85304fcc170197bd3578218a19d0ffb9e9fe122a96977027eb4f578767ef",
+    "summary.json": "758e72eb4ca7f2a27c992e72e5220535dc357e99cce75d6bba737003d5def1ce"
+  }
+}

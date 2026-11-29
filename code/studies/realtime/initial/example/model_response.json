@@ -1,0 +1,93 @@
+{
+  "policy": "ollama",
+  "player_id": 2,
+  "model": "gemma4:latest",
+  "source_loop": 169,
+  "request_id": "p2_q003",
+  "request_started_monotonic": 750158.2420425,
+  "input_frame": "p2_0019.png",
+  "input_frame_sha256": "b3c319e265cb08161c858ff25857c2c1ffdd4a748dc9c2fe3ab7c6e18db91244",
+  "observation_mode": "image-and-state",
+  "interface": "index",
+  "format_schema": {
+    "type": "object",
+    "properties": {
+      "choice": {
+        "type": "integer",
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "required": [
+      "choice"
+    ],
+    "additionalProperties": false
+  },
+  "realtime": true,
+  "prompt_version": "cooperative_squad_v3",
+  "system_prompt_sha256": "eb34e6b8059e3b22fc6c503541a9404d33de332ab78dc4ef9c74ef847eeceee5",
+  "behavior_profile": "none",
+  "messages_without_image_bytes": [
+    {
+      "role": "system",
+      "content": "You control the friendly Marines in a StarCraft II cooperative tactical scenario. Use the native screenshot and visible unit state to defeat the enemy Marines. Select one of the listed commands. Fight in the central combat area described by the public rally point. If no enemy is visible, use movement to search near that point. ATTACK orders automatically approach a visible target and fire when in range. CONTINUE keeps existing orders; HOLD stops movement and only fires at enemies in range. World x increases right and y up. Reply only as JSON with a choice field. No explanation. Current own_orders list each owned unit's native orders: ability 23 attacks target_id, 16 moves to x,y, 18 holds position. An empty list means that unit has no persistent order. CONTINUE preserves the current orders without resubmitting them. The choice value must be an integer copied from the available command keys. Return the numeric key, never an action name. Unlisted action indices are unavailable. The game continues while you decide. You and another controller share one team and the native camera. Only friendly f-identifiers belong to your assigned squad. Allied a-identifiers are your teammate's units; you cannot command or attack them. Both squads win or lose together against the built-in Easy opponent. A defeated squad is not a team defeat while its teammate remains alive."
+    },
+    {
+      "role": "user",
+      "content": "{\"state\": {\"game_loop\": 169, \"bounds\": [12, 10, 76, 74], \"task\": {\"objective\": \"Work with the allied squad to defeat the opposing Computer/Easy Marine squad\", \"public_rally_point\": [44.0, 42.0], \"visibility\": \"Only currently visible enemies; absence is not elimination\", \"scope\": \"Both controllers share team victory; native bases are outside this tactical task\"}, \"units\": [{\"id\": \"e1\", \"side\": \"enemy\", \"health\": 9.0, \"health_max\": 45.0, \"x\": 54.99378204345703, \"y\": 53.90659713745117}, {\"id\": \"e2\", \"side\": \"enemy\", \"health\": 45.0, \"health_max\": 45.0, \"x\": 55.99378204345703, \"y\": 52.40659713745117}, {\"id\": \"e3\", \"side\": \"enemy\", \"health\": 18.0, \"health_max\": 45.0, \"x\": 53.99378204345703, \"y\": 55.40659713745117}, {\"id\": \"f1\", \"side\": \"friendly\", \"health\": 15.0, \"health_max\": 45.0, \"x\": 50.18327713012695, \"y\": 48.94292449951172}], \"allied_units\": [{\"id\": \"a1\", \"health\": 30.0, \"health_max\": 45.0, \"x\": 49.717872619628906, \"y\": 49.450172424316406, \"commandable\": false}, {\"id\": \"a2\", \"health\": 45.0, \"health_max\": 45.0, \"x\": 44.573089599609375, \"y\": 44.372467041015625, \"commandable\": false}], \"own_orders\": {\"f1\": [{\"ability_id\": 23, \"target_id\": \"e1\", \"x\": 0.0, \"y\": 0.0}]}}, \"recent_decisions\": [], \"commands\": {\"0\": {\"name\": \"CONTINUE\", \"description\": \"Keep previous orders; issue no new command\"}, \"1\": {\"name\": \"HOLD\", \"description\": \"All friendly Marines hold position\"}, \"2\": {\"name\": \"RETREAT_ALL\", \"description\": \"All friendly Marines retreat from visible enemies\"}, \"3\": {\"name\": \"MOVE_LEFT\", \"description\": \"Move the squad to (46.18, 48.94)\"}, \"4\": {\"name\": \"MOVE_RIGHT\", \"description\": \"Move the squad to (54.18, 48.94)\"}, \"5\": {\"name\": \"MOVE_UP\", \"description\": \"Move the squad to (50.18, 52.94)\"}, \"6\": {\"name\": \"MOVE_DOWN\", \"description\": \"Move the squad to (50.18, 44.94)\"}, \"7\": {\"name\": \"ATTACK_e1\", \"description\": \"Focus fire on e1\"}, \"8\": {\"name\": \"ATTACK_e2\", \"description\": \"Focus fire on e2\"}, \"9\": {\"name\": \"ATTACK_e3\", \"description\": \"Focus fire on e3\"}, \"10\": {\"name\": \"RETREAT_f1\", \"description\": \"f1 retreats; others keep their orders\"}}}"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 1729,
+    "num_predict": 32,
+    "num_ctx": 8192,
+    "num_thread": 4
+  },
+  "error": null,
+  "response": {
+    "model": "gemma4:latest",
+    "created_at": "2026-11-18T14:40:35.280054Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"choice\": 7}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3313736083,
+    "load_duration": 135127125,
+    "prompt_eval_count": 1492,
+    "prompt_eval_duration": 1314745708,
+    "eval_count": 7,
+    "eval_duration": 97824583
+  },
+  "selected_choice": "ATTACK_e1",
+  "selected_action_index": 7,
+  "response_finished_monotonic": 750161.557643791,
+  "wall_seconds": 3.315601291018538,
+  "decision": {
+    "actions": [
+      {
+        "action": "ATTACK",
+        "unit_ids": [
+          "f1"
+        ],
+        "target_id": "e1",
+        "x": null,
+        "y": null
+      }
+    ],
+    "reason": "Focus fire on e1"
+  }
+}

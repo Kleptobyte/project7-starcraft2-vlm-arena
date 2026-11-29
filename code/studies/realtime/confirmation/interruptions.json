@@ -1,0 +1,21 @@
+[
+  {
+    "context": "opening_09_2",
+    "arm": "dense",
+    "start_loop": 64,
+    "opening_end_exclusive": 128,
+    "first_outside_unit_loop": 433,
+    "extra_units": [
+      {
+        "owner": 2,
+        "unit_type": 19,
+        "health": 109.844482421875
+      }
+    ],
+    "last_valid_observation_loop": 427,
+    "issued_model_calls_before_stop": 13,
+    "stored_model_responses_before_shutdown": 13,
+    "native_outcome": null,
+    "replay_sha256": "4c4be0d059441eaa18b9ec5110a06eedb1d946d97bd25ff747f08bbbdff51c32"
+  }
+]

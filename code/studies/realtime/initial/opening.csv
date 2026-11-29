@@ -1,0 +1,13 @@
+context,seed,geometry,dense_opening_requests,dense_remaining_requests,dense_all_friendly_alive_through_cutoff,event_opening_requests,event_remaining_requests,event_all_friendly_alive_through_cutoff
+eval_029,261116801,stagger/7.0/left,4,0,True,4,0,True
+eval_025,261116701,stagger/6.0/left,4,4,True,2,7,True
+eval_033,261116901,stagger/8.0/left,4,3,True,4,4,True
+eval_041,261117101,stagger/7.0/right,4,4,True,2,6,True
+eval_001,261116101,line/6.0/left,4,4,True,2,6,True
+eval_005,261116201,line/7.0/left,4,17,True,3,16,True
+eval_037,261117001,stagger/6.0/right,4,4,True,2,6,True
+eval_009,261116301,line/8.0/left,4,16,True,4,16,True
+eval_017,261116501,line/7.0/right,4,16,True,4,16,True
+eval_045,261117201,stagger/8.0/right,4,1,True,2,4,True
+eval_013,261116401,line/6.0/right,4,16,True,4,4,True
+eval_021,261116601,line/8.0/right,4,2,True,4,3,True

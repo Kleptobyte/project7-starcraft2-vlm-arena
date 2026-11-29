@@ -1,0 +1,12 @@
+{
+  "cross_checked_openings": 72,
+  "cross_checked_final_outcomes": 71,
+  "cross_checked_replays": 72,
+  "sha256_native_audit_table": "c4dcdb5366ef076a590f0766b1ca265ac6a2ff9e9b4599cb1ff373234d82f9c9",
+  "source_sha256": {
+    "audit_native.py": "cd3733a5ae165e90561215efb5c4a68dad7231c8182498f295250601c1d10ab8",
+    "verify_72.py": "6f58092c7e6bbeedba21687f4597d30e3c695e147d7bbb033b49331ecb31ac23"
+  },
+  "raw_files": 11460,
+  "raw_sha256_index": "3146336dde4ac12499316c316d4608f3b0758f0bfef9d160f763c58298b85151"
+}

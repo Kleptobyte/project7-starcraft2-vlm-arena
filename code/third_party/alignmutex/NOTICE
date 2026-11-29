@@ -1,0 +1,14 @@
+alignmutex.c is an unmodified source file from JustinAWei/local-play-bootstrap,
+commit 7a845fdd2d1d3b20647cb46a4436485fc0c68e4f, proposed in:
+https://github.com/aiarena/local-play-bootstrap/pull/22
+
+The upstream repository distributes this source under GNU GPL version 3.
+Its complete LICENSE accompanies this file. source.json records the immutable
+source URLs and SHA-256 hashes. The Dockerfile compiles the source locally;
+the project does not download or vendor an opaque prebuilt shared library.
+
+Purpose: work around SC2 4.10's misaligned pthread mutexes under Linux Rosetta.
+Scope: glibc x86-64, process-private normal/recursive/errorcheck/adaptive
+mutexes. Robust, process-shared and priority-inheritance attributes are not
+preserved. This is a compatibility workaround, not an official Blizzard fix.
+Set SC2_USE_ALIGNMUTEX=0 to disable it for native x86-64 or QEMU comparisons.

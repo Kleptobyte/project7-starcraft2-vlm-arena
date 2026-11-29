@@ -1,0 +1,22 @@
+{
+  "plan_sha256": "3673aeecbb2ad1e57da91f935b49cab91f78848d6aee24a7e78f399aa7e15e60",
+  "protocol_sha256": "49440a3f05e938899a309e25cd7de4a2197e4cef3f807467dd3910201e75c68d",
+  "analysis_sha256": {
+    "score.py": "a9b5e29cb92d88c4a7b9cbdb7230eb046df0a8cc4a53961a8cee39c25b17dabc",
+    "reproduce.py": "b9167bfbe2747f777406a8dcb19a5084522b9b2144df2e4f35eb551c40e9b051"
+  },
+  "prior_provenance_sha256": "31e000ac44acd674265414fd03e62ad9b050a07856e8f69a0d8b2611b2e564e2",
+  "asset_sha256": {
+    "Maps/Melee/Flat64.SC2Map": "e699838666a5b27754fc82e97342559186e5edd1ae29b0f2c3aaa711a616107d",
+    "Versions/Base75689/SC2_x64": "115f65a49191c504f6336f7d5b7818b23dbba3d7a45cacf9142c86c959abaa41"
+  },
+  "gameplay_functions_sha256": {
+    "verify_initial": "4614755ca020d906a863f8e1f360ed7c734c99e98fdce62d385b48fdaf307461",
+    "max_displacement": "6d494b582b48d8ce8c80fb1062abf5d5dc8d7243c9239648a73a8cc3ab1d013b",
+    "worker": "b4e935c2013e3e6edcf89f8a07362b661d186fc3de5cb2c40d028cdc07bdc65a",
+    "current_loop": "06bb0b0bc81d04d8e0b7cb932031750332982cba7c5502a848e4bc94345f1b27",
+    "play": "680e2c75f4f96d87057d6da08d0a516cff4ffc58d7d6eddd906d80118787f19d",
+    "inside_request": "b3153e17e3e4672dca946608de329c8f32ba47d1c1ee4a632d65e061eb9dd154",
+    "clock_evidence": "2091fde28616debab87c4c161d031c61f18d5fcc53d0c5657782a2c861cf4dd1"
+  }
+}

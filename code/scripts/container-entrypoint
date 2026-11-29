@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+# This affects this container's process tree only, never the host or image build.
+# Use SC2_USE_ALIGNMUTEX=0 for native x86-64 or QEMU comparison runs.
+case "${SC2_USE_ALIGNMUTEX:-0}" in
+    1) export LD_PRELOAD="/opt/compat/alignmutex.so${LD_PRELOAD:+:$LD_PRELOAD}" ;;
+    0) ;;
+    *) echo 'SC2_USE_ALIGNMUTEX must be 0 or 1.' >&2; exit 2 ;;
+esac
+
+exec "$@"

@@ -1,0 +1,685 @@
+{
+  "study": "live_opening_confirmation",
+  "question": "How much VLM inference can we remove before friendly losses or mission failures increase?",
+  "model": {
+    "cached_only": true,
+    "temperature": 0,
+    "seed": 1729,
+    "num_predict": 32,
+    "num_ctx": 8192,
+    "num_thread": 4,
+    "think": false,
+    "observation_mode": "image-and-state",
+    "interface": "index",
+    "style_profile": "none",
+    "history_mode": "none",
+    "prompt_rule": "Same task, action menu, input fields and template in every VLM arm; no arm label, query budget, schedule, style text or prior decision history in the model input.",
+    "name": "gemma4:latest",
+    "digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "server_version": "0.22.1",
+    "server_executable_sha256": "eea8a8a1841f95a39ab6001390ada9b5485db92d0afc81dca2087ecb3c4b8ca3",
+    "schema_enforcement": "Strict schema preflight remains mandatory; no relaxed parsing or out-of-schema choices."
+  },
+  "clock": "realtime",
+  "opening_loops": 64,
+  "period_loops": 16,
+  "poll_seconds": 0.14,
+  "game_seconds": 25,
+  "request_timeout_seconds": 60,
+  "game_wall_seconds": 150,
+  "campaign_wall_seconds": 5400,
+  "max_initial_displacement": 1.0,
+  "source_plan_sha256": "1284a9200e5ec1530a2bcc008692dd2b0c177744c0cb5f5a6a6241433bcec4c4",
+  "protocol_sha256": "49440a3f05e938899a309e25cd7de4a2197e4cef3f807467dd3910201e75c68d",
+  "qualification": [],
+  "evaluation": [
+    {
+      "geometry_index": 2,
+      "layout": "line",
+      "swap_sides": false,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_02_2",
+      "seed": 1278724816,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "script",
+        "dense",
+        "event"
+      ],
+      "execution_position": 1
+    },
+    {
+      "geometry_index": 1,
+      "layout": "line",
+      "swap_sides": false,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_01_1",
+      "seed": 1238663166,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "dense",
+        "script",
+        "event"
+      ],
+      "execution_position": 2
+    },
+    {
+      "geometry_index": 3,
+      "layout": "line",
+      "swap_sides": true,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_03_2",
+      "seed": 1278784736,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "dense",
+        "script",
+        "event"
+      ],
+      "execution_position": 3
+    },
+    {
+      "geometry_index": 2,
+      "layout": "line",
+      "swap_sides": false,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_02_1",
+      "seed": 1758235318,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "event",
+        "dense",
+        "script"
+      ],
+      "execution_position": 4
+    },
+    {
+      "geometry_index": 5,
+      "layout": "line",
+      "swap_sides": true,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_05_2",
+      "seed": 1513385496,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "dense",
+        "event",
+        "script"
+      ],
+      "execution_position": 5
+    },
+    {
+      "geometry_index": 11,
+      "layout": "stagger",
+      "swap_sides": true,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_11_2",
+      "seed": 1534715375,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "dense",
+        "event",
+        "script"
+      ],
+      "execution_position": 6
+    },
+    {
+      "geometry_index": 8,
+      "layout": "stagger",
+      "swap_sides": false,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_08_1",
+      "seed": 1272817110,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "event",
+        "dense",
+        "script"
+      ],
+      "execution_position": 7
+    },
+    {
+      "geometry_index": 1,
+      "layout": "line",
+      "swap_sides": false,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_01_2",
+      "seed": 1666680684,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "event",
+        "script",
+        "dense"
+      ],
+      "execution_position": 8
+    },
+    {
+      "geometry_index": 10,
+      "layout": "stagger",
+      "swap_sides": true,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_10_2",
+      "seed": 1007001962,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "event",
+        "dense",
+        "script"
+      ],
+      "execution_position": 9
+    },
+    {
+      "geometry_index": 11,
+      "layout": "stagger",
+      "swap_sides": true,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_11_1",
+      "seed": 1224766102,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "script",
+        "event",
+        "dense"
+      ],
+      "execution_position": 10
+    },
+    {
+      "geometry_index": 6,
+      "layout": "stagger",
+      "swap_sides": false,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_06_1",
+      "seed": 1336530479,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        45,
+        30
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "dense",
+        "event",
+        "script"
+      ],
+      "execution_position": 11
+    },
+    {
+      "geometry_index": 0,
+      "layout": "line",
+      "swap_sides": false,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_00_1",
+      "seed": 1639677417,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "dense",
+        "event",
+        "script"
+      ],
+      "execution_position": 12
+    },
+    {
+      "geometry_index": 10,
+      "layout": "stagger",
+      "swap_sides": true,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_10_1",
+      "seed": 1726850477,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "script",
+        "dense",
+        "event"
+      ],
+      "execution_position": 13
+    },
+    {
+      "geometry_index": 7,
+      "layout": "stagger",
+      "swap_sides": false,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_07_1",
+      "seed": 1862949625,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "dense",
+        "script",
+        "event"
+      ],
+      "execution_position": 14
+    },
+    {
+      "geometry_index": 9,
+      "layout": "stagger",
+      "swap_sides": true,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_09_2",
+      "seed": 1204031996,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "dense",
+        "script",
+        "event"
+      ],
+      "execution_position": 15
+    },
+    {
+      "geometry_index": 0,
+      "layout": "line",
+      "swap_sides": false,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_00_2",
+      "seed": 1658268815,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        45,
+        30
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "script",
+        "event",
+        "dense"
+      ],
+      "execution_position": 16
+    },
+    {
+      "geometry_index": 5,
+      "layout": "line",
+      "swap_sides": true,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_05_1",
+      "seed": 1373693249,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "script",
+        "event",
+        "dense"
+      ],
+      "execution_position": 17
+    },
+    {
+      "geometry_index": 4,
+      "layout": "line",
+      "swap_sides": true,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_04_2",
+      "seed": 1778760623,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "event",
+        "dense",
+        "script"
+      ],
+      "execution_position": 18
+    },
+    {
+      "geometry_index": 6,
+      "layout": "stagger",
+      "swap_sides": false,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_06_2",
+      "seed": 1711882614,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "script",
+        "event",
+        "dense"
+      ],
+      "execution_position": 19
+    },
+    {
+      "geometry_index": 7,
+      "layout": "stagger",
+      "swap_sides": false,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_07_2",
+      "seed": 1225886747,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "event",
+        "script",
+        "dense"
+      ],
+      "execution_position": 20
+    },
+    {
+      "geometry_index": 8,
+      "layout": "stagger",
+      "swap_sides": false,
+      "gap": 8.0,
+      "health": "mixed",
+      "context_id": "opening_08_2",
+      "seed": 1821178165,
+      "seed_slot": 2,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        15,
+        30
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "script",
+        "dense",
+        "event"
+      ],
+      "execution_position": 21
+    },
+    {
+      "geometry_index": 9,
+      "layout": "stagger",
+      "swap_sides": true,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_09_1",
+      "seed": 1357273096,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "event",
+        "script",
+        "dense"
+      ],
+      "execution_position": 22
+    },
+    {
+      "geometry_index": 4,
+      "layout": "line",
+      "swap_sides": true,
+      "gap": 7.0,
+      "health": "mixed",
+      "context_id": "opening_04_1",
+      "seed": 1575908188,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        15,
+        30,
+        45
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        45,
+        15
+      ],
+      "controller_order": 0,
+      "arm_order": [
+        "script",
+        "dense",
+        "event"
+      ],
+      "execution_position": 23
+    },
+    {
+      "geometry_index": 3,
+      "layout": "line",
+      "swap_sides": true,
+      "gap": 6.0,
+      "health": "mixed",
+      "context_id": "opening_03_1",
+      "seed": 1114733200,
+      "seed_slot": 1,
+      "expected_friendly_hp_by_spawn": [
+        45,
+        30,
+        15
+      ],
+      "expected_enemy_hp_by_spawn": [
+        30,
+        15,
+        45
+      ],
+      "controller_order": 1,
+      "arm_order": [
+        "event",
+        "script",
+        "dense"
+      ],
+      "execution_position": 24
+    }
+  ]
+}

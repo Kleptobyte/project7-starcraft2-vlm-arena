@@ -1,0 +1,533 @@
+context,method,id,player,source_loop,source_tick,choice,http_s,native_loops_strictly_inside_request,prompt,out,trigger_reasons,ticks_since_previous_query,age_at_validation,native_execution,status,command_intent,late,stale,unavailable_actor,unavailable_target,fallback,native_submitted,native_accepted,deduplicated_actors,model_error
+eval_029,dense,p1_q001,1,64,0,ATTACK_e1,1.7417830000631511,30,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 108, 'age': 44}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,dense,p2_q001,2,64,0,ATTACK_e1,2.67669166601263,42,1299,7,['first_query'],,57,"[{'command': 0, 'executed_loop': 122, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,dense,p1_q002,1,108,2,ATTACK_e1,2.085731041035615,36,1468,7,['dense_tick'],2,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_029,dense,p2_q002,2,122,3,ATTACK_e1,3.1383075000485405,24,1347,7,['dense_tick'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_029,event,p2_q001,2,64,0,ATTACK_e1,1.7103304999182,29,1299,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 108, 'age': 44}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,event,p1_q001,1,64,0,ATTACK_e1,2.682971457950771,46,1331,7,['first_query'],,56,"[{'command': 0, 'executed_loop': 120, 'age': 56}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,event,p2_q002,2,108,2,ATTACK_e1,2.027877042070031,30,1357,7,['visible_enemies_changed'],2,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_029,event,p1_q002,1,121,3,ATTACK_e1,3.1103044169722125,24,1380,7,['visible_enemies_changed'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_029,script,p1_q001,1,64,0,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,script,p2_q001,2,64,0,ATTACK_e2,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,script,p1_q002,1,80,1,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_029,script,p2_q002,2,80,1,ATTACK_e2,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 87, 'age': 7}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_029,script,p1_q003,1,96,2,ATTACK_e3,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 99, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,script,p2_q003,2,96,2,ATTACK_e3,,,,,['script_check'],,8,"[{'command': 0, 'executed_loop': 104, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,script,p1_q004,1,113,3,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_029,script,p2_q004,2,113,3,ATTACK_e3,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_029,script,p1_q005,1,129,4,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 132, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,script,p2_q005,2,129,4,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 135, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_029,script,p1_q006,1,144,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_029,script,p2_q006,2,144,5,ATTACK_e1,,,,,['script_check'],,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_025,dense,p2_q001,2,64,0,ATTACK_e1,1.6833941249642521,31,1299,7,['first_query'],,40,"[{'command': 0, 'executed_loop': 105, 'age': 41}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,dense,p1_q001,1,64,0,ATTACK_e1,2.6554043339565396,50,1331,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,dense,p2_q002,2,105,2,ATTACK_e1,2.6758996670832857,46,1506,10,['dense_tick'],2,64,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,dense,p1_q002,1,126,3,ATTACK_e3,3.5527496659196913,68,1524,11,['dense_tick'],3,81,"[{'command': 0, 'executed_loop': 207, 'age': 81}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,dense,p2_q003,2,169,6,ATTACK_e1,3.315601291018538,58,1492,7,['dense_tick'],4,71,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_025,dense,p1_q003,1,208,9,ATTACK_e3,3.1777680419618264,51,1364,7,['dense_tick'],6,67,"[{'command': 0, 'executed_loop': 275, 'age': 67}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_025,dense,p1_q004,1,275,13,ATTACK_e2,1.7477581659331918,24,1364,7,['dense_tick'],4,44,"[{'command': 0, 'executed_loop': 320, 'age': 45}]",accepted_pruned,True,False,True,True,False,False,1,1,0,False
+eval_025,dense,p1_q005,1,320,16,ATTACK_e2,1.6548279579728842,6,1153,10,['dense_tick'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_025,script,p2_q001,2,64,0,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 67, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,script,p1_q001,1,64,0,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,script,p2_q002,2,85,1,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q002,1,85,1,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q003,2,102,2,ATTACK_e3,,,,,['script_check'],,5,"[{'command': 0, 'executed_loop': 107, 'age': 5}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,script,p1_q003,1,102,2,ATTACK_e3,,,,,['script_check'],,8,"[{'command': 0, 'executed_loop': 110, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,script,p2_q004,2,113,3,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q004,1,113,3,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q005,2,128,4,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q005,1,128,4,ATTACK_e3,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q006,2,144,5,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q006,1,144,5,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q007,2,165,6,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q007,1,165,6,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q008,2,180,7,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q008,1,180,7,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q009,2,195,8,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,script,p1_q009,1,195,8,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p2_q010,2,209,9,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 212, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,script,p1_q010,1,209,9,ATTACK_e2,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 216, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,script,p1_q011,1,225,10,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p1_q012,1,242,11,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,script,p1_q013,1,261,12,ATTACK_e2,,,,,['script_check'],,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_025,event,p1_q001,1,64,0,ATTACK_e1,1.7417868330376223,30,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,event,p2_q001,2,64,0,ATTACK_e1,2.6885767090134323,51,1299,7,['first_query'],,63,"[{'command': 0, 'executed_loop': 127, 'age': 63}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,event,p2_q002,2,130,4,ATTACK_e1,1.890814832993783,31,1493,7,['max_silent_ticks'],4,46,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_025,event,p1_q002,1,130,4,ATTACK_e1,3.101910667028278,62,1558,7,['max_silent_ticks'],4,71,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_025,event,p2_q003,2,192,8,ATTACK_e1,2.0001767500070855,32,1448,7,['max_silent_ticks'],4,42,"[{'command': 0, 'executed_loop': 234, 'age': 42}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_025,event,p1_q003,1,201,8,ATTACK_e1,3.3280202919850126,57,1513,7,['max_silent_ticks'],4,75,"[{'command': 0, 'executed_loop': 276, 'age': 75}]",fallback_submitted,True,False,True,True,True,True,1,1,0,False
+eval_025,event,p2_q004,2,234,10,ATTACK_e2,3.127912166994065,54,1268,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold']",2,72,[],discarded_no_live_assigned_units,True,False,True,True,False,False,0,0,0,False
+eval_025,event,p1_q004,1,276,13,ATTACK_e2,2.6147389999823645,48,1183,7,"['owned_roster_changed', 'visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold', 'max_silent_ticks']",5,61,"[{'command': 0, 'executed_loop': 337, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_025,event,p1_q005,1,337,17,ATTACK_e2,1.4640935830539092,24,1103,7,"['damage_threshold', 'max_silent_ticks']",4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_033,event,p1_q001,1,64,0,ATTACK_e1,1.7484031249769032,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,event,p2_q001,2,64,0,ATTACK_e1,2.6224627080373466,52,1299,7,['first_query'],,61,"[{'command': 0, 'executed_loop': 125, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,event,p1_q002,1,106,2,ATTACK_e1,2.2905144579708576,38,1336,7,['visible_enemies_changed'],2,56,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,event,p2_q002,2,125,3,ATTACK_e1,3.0950957080349326,55,1427,7,['visible_enemies_changed'],3,73,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,event,p1_q003,1,162,6,ATTACK_e1,3.125295541016385,60,1458,7,['max_silent_ticks'],4,72,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,event,p2_q003,2,198,8,ATTACK_e1,3.22188579197973,59,1492,7,"['visible_enemies_changed', 'max_silent_ticks']",5,76,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_033,event,p1_q004,1,234,10,ATTACK_e1,3.3694708340335637,64,1518,7,"['visible_enemies_changed', 'max_silent_ticks']",4,77,"[{'command': 0, 'executed_loop': 311, 'age': 77}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_033,event,p1_q005,1,311,15,ATTACK_e2,1.7462318750331178,,1363,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold', 'max_silent_ticks']",5,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_033,dense,p1_q001,1,64,0,ATTACK_e1,1.757313665933907,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,dense,p2_q001,2,64,0,ATTACK_e1,2.637375916936435,52,1299,7,['first_query'],,61,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,dense,p1_q002,1,107,2,CONTINUE,2.472098292084411,44,1456,10,['dense_tick'],2,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_033,dense,p2_q002,2,126,3,ATTACK_e1,3.2796652499819174,61,1425,7,['dense_tick'],3,75,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,dense,p1_q003,1,164,6,ATTACK_e1,3.229770499980077,61,1454,7,['dense_tick'],4,74,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,dense,p2_q003,2,201,8,ATTACK_e1,3.285819208016619,62,1496,7,['dense_tick'],5,75,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_033,dense,p1_q004,1,238,10,ATTACK_e1,3.366808208054863,60,1510,7,['dense_tick'],4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_033,script,p1_q001,1,64,0,ATTACK_e3,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,script,p2_q001,2,64,0,ATTACK_e3,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,script,p1_q002,1,80,1,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q002,2,80,1,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q003,1,101,2,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q003,2,101,2,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q004,1,116,3,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 119, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,script,p2_q004,2,116,3,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 123, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,script,p1_q005,1,132,4,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q005,2,132,4,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q006,1,147,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q006,2,147,5,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q007,1,162,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q007,2,162,6,ATTACK_e1,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q008,1,178,7,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q008,2,178,7,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q009,1,193,8,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q009,2,193,8,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q010,1,208,9,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q010,2,208,9,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q011,1,229,10,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q011,2,229,10,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q012,1,244,11,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 247, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,script,p2_q012,2,244,11,ATTACK_e2,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 250, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_033,script,p1_q013,1,259,12,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_033,script,p2_q013,2,259,12,ATTACK_e2,,,,,['script_check'],,5,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p1_q014,1,273,13,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_033,script,p2_q014,2,273,13,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,event,p2_q001,2,64,0,ATTACK_e1,1.6930322089465335,31,1299,7,['first_query'],,40,"[{'command': 0, 'executed_loop': 105, 'age': 41}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,event,p1_q001,1,64,0,ATTACK_e1,2.6019437920767814,50,1331,7,['first_query'],,60,"[{'command': 0, 'executed_loop': 125, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,event,p1_q002,1,128,4,ATTACK_e1,1.9661012080032378,31,1557,7,['max_silent_ticks'],4,47,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,event,p2_q002,2,128,4,ATTACK_e1,3.0207604590104893,57,1492,7,['max_silent_ticks'],4,74,"[{'command': 0, 'executed_loop': 204, 'age': 76}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_041,event,p2_q003,2,204,8,ATTACK_e2,1.8220834579551592,37,1377,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'max_silent_ticks']",4,43,"[{'command': 0, 'executed_loop': 247, 'age': 43}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,event,p1_q003,1,204,8,ATTACK_e2,2.923453583032824,49,1457,7,"['visible_enemies_changed', 'target_unavailable', 'max_silent_ticks']",4,67,"[{'command': 0, 'executed_loop': 272, 'age': 68}]",fallback_submitted,True,False,True,True,True,True,1,1,0,False
+eval_041,event,p2_q004,2,256,12,ATTACK_e2,2.056128083029762,25,1295,7,['max_silent_ticks'],4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_041,event,p1_q004,1,272,13,ATTACK_e3,2.886698708985932,6,1263,7,"['owned_roster_changed', 'visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold', 'max_silent_ticks']",5,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_041,script,p2_q001,2,64,0,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,script,p1_q001,1,64,0,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,script,p2_q002,2,85,1,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q002,1,85,1,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q003,2,101,2,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q003,1,101,2,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q004,2,117,3,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q004,1,117,3,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q005,2,132,4,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q005,1,132,4,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q006,2,148,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q006,1,148,5,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q007,2,163,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q007,1,163,6,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q008,2,179,7,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q008,1,179,7,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q009,2,196,8,ATTACK_e3,,,,,['script_check'],,5,"[{'command': 0, 'executed_loop': 201, 'age': 5}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,script,p1_q009,1,196,8,ATTACK_e3,,,,,['script_check'],,8,"[{'command': 0, 'executed_loop': 204, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,script,p2_q010,2,213,9,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_041,script,p1_q010,1,213,9,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p2_q011,2,228,10,ATTACK_e2,,,,,['script_check'],,3,[],discarded_no_live_assigned_units,True,False,True,True,False,False,0,0,0,False
+eval_041,script,p1_q011,1,228,10,ATTACK_e2,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 234, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,script,p1_q012,1,243,11,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p1_q013,1,261,12,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p1_q014,1,273,13,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,script,p1_q015,1,292,14,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,dense,p1_q001,1,64,0,ATTACK_e1,1.7440752920228988,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,dense,p2_q001,2,64,0,ATTACK_e1,2.589711791020818,45,1299,7,['first_query'],,60,"[{'command': 0, 'executed_loop': 125, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,dense,p1_q002,1,106,2,ATTACK_e1,2.3781611250014976,37,1441,7,['dense_tick'],2,56,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_041,dense,p2_q002,2,125,3,ATTACK_e3,3.305531666963361,62,1524,7,['dense_tick'],3,75,"[{'command': 0, 'executed_loop': 201, 'age': 76}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_041,dense,p1_q003,1,162,6,ATTACK_e1,3.419782124925405,59,1559,7,['dense_tick'],4,72,"[{'command': 0, 'executed_loop': 234, 'age': 72}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_041,dense,p2_q003,2,201,8,ATTACK_e1,3.3924416250083596,57,1480,7,['dense_tick'],5,71,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_041,dense,p1_q004,1,234,10,CONTINUE,3.293070708983578,62,1467,7,['dense_tick'],4,76,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_041,dense,p1_q005,1,310,15,ATTACK_e2,1.5419954169774428,12,1157,7,['dense_tick'],5,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_001,script,p1_q001,1,64,0,ATTACK_e3,,,,,['script_check'],,4,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,script,p2_q001,2,64,0,ATTACK_e3,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,script,p1_q002,1,80,1,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,script,p2_q002,2,80,1,ATTACK_e3,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q003,1,96,2,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,script,p2_q003,2,96,2,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q004,1,117,3,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,script,p2_q004,2,117,3,ATTACK_e3,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q005,1,133,4,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,script,p2_q005,2,133,4,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q006,1,148,5,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,script,p2_q006,2,148,5,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q007,1,163,6,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,script,p2_q007,2,163,6,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q008,1,181,7,ATTACK_e2,,,,,['script_check'],,2,"[{'command': 0, 'executed_loop': 184, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,script,p2_q008,2,181,7,ATTACK_e2,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 189, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,script,p1_q009,1,192,8,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p2_q009,2,192,8,ATTACK_e2,,,,,['script_check'],,5,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q010,1,212,9,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p2_q010,2,212,9,ATTACK_e2,,,,,['script_check'],,6,[],discarded_no_live_assigned_units,True,False,True,True,False,False,0,0,0,False
+eval_001,script,p1_q011,1,227,10,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q012,1,245,11,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 248, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,script,p1_q013,1,257,12,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q014,1,275,13,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q015,1,293,14,ATTACK_e1,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,script,p1_q016,1,305,15,ATTACK_e1,,,,,['script_check'],,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_001,dense,p1_q001,1,64,0,ATTACK_e1,1.7491587499389425,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,dense,p2_q001,2,64,0,ATTACK_e1,2.660201499937102,52,1299,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,dense,p1_q002,1,106,2,ATTACK_e1,2.518444083048962,44,1520,7,['dense_tick'],2,59,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,dense,p2_q002,2,126,3,ATTACK_e1,3.484802499995567,62,1515,10,['dense_tick'],3,81,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,dense,p1_q003,1,165,6,ATTACK_e1,3.586006874917075,67,1557,11,['dense_tick'],4,85,"[{'command': 0, 'executed_loop': 250, 'age': 85}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_001,dense,p2_q003,2,207,8,ATTACK_e1,3.446262791985646,67,1493,7,['dense_tick'],5,79,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_001,dense,p1_q004,1,250,11,ATTACK_e2,3.222959917038679,66,1425,10,['dense_tick'],5,73,"[{'command': 0, 'executed_loop': 324, 'age': 74}]",accepted_pruned,True,False,True,True,False,False,1,1,0,False
+eval_001,dense,p1_q005,1,324,16,ATTACK_e2,1.5484749169554561,6,1164,7,['dense_tick'],5,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_001,event,p1_q001,1,64,0,ATTACK_e1,1.7511035830248147,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,event,p2_q001,2,64,0,ATTACK_e1,2.6633910830132663,52,1299,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_001,event,p1_q002,1,129,4,ATTACK_e1,1.9934667919296771,37,1553,7,['max_silent_ticks'],4,47,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_001,event,p2_q002,2,129,4,ATTACK_e1,3.064342207973823,56,1488,7,['max_silent_ticks'],4,71,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_001,event,p2_q003,2,201,8,ATTACK_e1,1.8872747500427067,38,1495,7,['max_silent_ticks'],4,44,"[{'command': 0, 'executed_loop': 245, 'age': 44}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_001,event,p1_q003,1,201,8,ATTACK_e1,3.0388815000187606,63,1560,7,['max_silent_ticks'],4,69,"[{'command': 0, 'executed_loop': 270, 'age': 69}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_001,event,p2_q004,2,245,11,ATTACK_e2,2.679779625032097,49,1417,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold']",3,62,[],discarded_no_live_assigned_units,True,False,True,True,False,False,0,0,0,False
+eval_001,event,p1_q004,1,270,12,ATTACK_e2,3.096044708043337,43,1291,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'orders_completed', 'max_silent_ticks']",4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_005,script,p2_q001,2,64,0,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,script,p1_q001,1,64,0,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,script,p2_q002,2,80,1,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q002,1,80,1,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p2_q003,2,101,2,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q003,1,101,2,ATTACK_e1,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p2_q004,2,117,3,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q004,1,117,3,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p2_q005,2,133,4,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q005,1,133,4,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p2_q006,2,148,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q006,1,148,5,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p2_q007,2,163,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q007,1,163,6,ATTACK_e1,,,,,['script_check'],,8,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p1_q008,1,176,7,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p1_q009,1,194,8,ATTACK_e2,,,,,['script_check'],,2,"[{'command': 0, 'executed_loop': 197, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,script,p1_q010,1,212,9,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_005,script,p1_q011,1,224,10,ATTACK_e3,,,,,['script_check'],,2,"[{'command': 0, 'executed_loop': 227, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,script,p1_q012,1,242,11,ATTACK_e3,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q013,1,259,12,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q014,1,277,13,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q015,1,289,14,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_005,script,p1_q016,1,307,15,ATTACK_e3,,,,,['script_check'],,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_005,event,p2_q001,2,64,0,ATTACK_e1,1.6962353750132024,31,1299,7,['first_query'],,40,"[{'command': 0, 'executed_loop': 105, 'age': 41}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_005,event,p1_q001,1,64,0,ATTACK_e1,2.6660635829903185,50,1331,7,['first_query'],,65,"[{'command': 0, 'executed_loop': 129, 'age': 65}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_005,event,p2_q002,2,105,2,CONTINUE,2.108820958994329,36,1078,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed']",2,49,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q002,1,129,4,CONTINUE,2.355228167027235,44,1110,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'max_silent_ticks']",4,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q003,2,164,6,CONTINUE,2.0890304590575397,36,1109,7,['max_silent_ticks'],4,51,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q003,1,194,8,CONTINUE,2.1198627499397844,36,1172,7,['max_silent_ticks'],4,51,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q004,2,224,10,CONTINUE,2.077405625022948,36,1109,7,['max_silent_ticks'],4,51,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q004,1,260,12,CONTINUE,1.819066458963789,30,1172,7,['max_silent_ticks'],4,45,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q005,2,290,14,CONTINUE,1.7517973750364035,30,1109,7,['max_silent_ticks'],4,42,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q005,1,321,16,CONTINUE,1.7784590419614688,28,1172,7,['max_silent_ticks'],4,43,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q006,2,354,18,CONTINUE,1.6003417909378186,25,1109,7,['max_silent_ticks'],4,41,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q006,1,385,20,CONTINUE,1.590301709016785,26,1172,7,['max_silent_ticks'],4,38,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q007,2,418,22,CONTINUE,1.4928077079821378,19,1109,7,['max_silent_ticks'],4,38,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q007,1,456,24,CONTINUE,1.607039708062075,25,1172,7,['max_silent_ticks'],4,39,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q008,2,484,26,CONTINUE,1.705104208085686,27,1109,7,['max_silent_ticks'],4,44,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q008,1,512,28,CONTINUE,1.929914833046496,33,1172,7,['max_silent_ticks'],4,45,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q009,2,545,30,CONTINUE,1.8052425000350922,29,1109,7,['max_silent_ticks'],4,45,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p1_q009,1,580,32,CONTINUE,1.7092680829809979,28,1172,7,['max_silent_ticks'],4,43,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,event,p2_q010,2,614,34,CONTINUE,1.5962816670071334,,1109,7,['max_silent_ticks'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q001,1,64,0,ATTACK_e1,1.7466041659936309,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_005,dense,p2_q001,2,64,0,ATTACK_e1,2.601270791958086,51,1299,7,['first_query'],,60,"[{'command': 0, 'executed_loop': 125, 'age': 61}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_005,dense,p1_q002,1,106,2,MOVE_RIGHT,2.018737999955192,30,1110,7,['dense_tick'],2,48,"[{'command': 0, 'executed_loop': 154, 'age': 48}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p2_q002,2,125,3,MOVE_RIGHT,2.4647823750274256,44,1078,7,['dense_tick'],3,55,"[{'command': 0, 'executed_loop': 180, 'age': 55}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p1_q003,1,154,5,CONTINUE,2.3616502500372007,37,1172,7,['dense_tick'],3,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p2_q003,2,180,7,CONTINUE,2.590062167029828,44,1137,7,['dense_tick'],4,63,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q004,1,212,9,CONTINUE,2.4841323340078816,44,1110,7,['dense_tick'],4,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p2_q004,2,243,11,CONTINUE,2.349970209063031,41,1078,7,['dense_tick'],4,55,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q005,1,270,12,MOVE_LEFT,2.408336708904244,40,1110,7,['dense_tick'],3,60,"[{'command': 0, 'executed_loop': 331, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p2_q005,2,298,14,CONTINUE,2.4659738750196993,38,1078,7,['dense_tick'],3,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q006,1,331,16,CONTINUE,2.3194750000257045,38,1110,7,['dense_tick'],4,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p2_q006,2,356,18,MOVE_LEFT,2.4666646249825135,44,1104,7,['dense_tick'],4,58,"[{'command': 0, 'executed_loop': 414, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p1_q007,1,388,20,MOVE_RIGHT,2.359167916001752,39,1110,7,['dense_tick'],4,57,"[{'command': 0, 'executed_loop': 446, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p2_q007,2,414,21,CONTINUE,2.4650290419813246,43,1078,7,['dense_tick'],3,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q008,1,446,23,CONTINUE,2.358658624929376,39,1110,7,['dense_tick'],3,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p2_q008,2,472,25,MOVE_LEFT,2.4853430830407888,45,1104,7,['dense_tick'],4,58,"[{'command': 0, 'executed_loop': 530, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p1_q009,1,504,27,CONTINUE,2.3857551249675453,39,1110,7,['dense_tick'],4,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p2_q009,2,530,29,CONTINUE,2.5319303340511397,45,1078,7,['dense_tick'],4,59,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q010,1,561,31,MOVE_LEFT,2.4599105410743505,41,1110,7,['dense_tick'],4,60,"[{'command': 0, 'executed_loop': 621, 'age': 60}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_005,dense,p2_q010,2,589,32,MOVE_RIGHT,2.488187958020717,26,1078,7,['dense_tick'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_005,dense,p1_q011,1,621,34,MOVE_LEFT,2.3851836659014225,,1110,7,['dense_tick'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_037,dense,p1_q001,1,64,0,ATTACK_e1,1.7517747500678524,31,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,dense,p2_q001,2,64,0,ATTACK_e1,2.689539832994342,52,1299,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 127, 'age': 63}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,dense,p1_q002,1,106,2,ATTACK_e1,2.5519120830576867,45,1526,7,['dense_tick'],2,59,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,dense,p2_q002,2,127,3,ATTACK_e1,3.391801582998596,63,1526,7,['dense_tick'],3,77,"[{'command': 0, 'executed_loop': 205, 'age': 78}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_037,dense,p1_q003,1,166,6,ATTACK_e1,3.427821666933596,63,1555,7,['dense_tick'],4,78,"[{'command': 0, 'executed_loop': 244, 'age': 78}]",fallback_submitted,True,False,True,True,True,True,1,1,0,False
+eval_037,dense,p2_q003,2,205,8,ATTACK_e3,3.264827208011411,53,1347,7,['dense_tick'],5,68,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_037,dense,p1_q004,1,245,11,ATTACK_e2,2.885941250016913,48,1187,7,['dense_tick'],5,59,"[{'command': 0, 'executed_loop': 304, 'age': 59}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,dense,p1_q005,1,304,15,ATTACK_e2,1.5799597500590608,,1153,7,['dense_tick'],4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_037,event,p2_q001,2,64,0,ATTACK_e1,1.6982248339336365,31,1299,7,['first_query'],,41,"[{'command': 0, 'executed_loop': 105, 'age': 41}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,event,p1_q001,1,64,0,ATTACK_e1,2.6746546250069514,51,1331,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,event,p1_q002,1,130,4,ATTACK_e1,1.9930896250298247,31,1558,7,['max_silent_ticks'],4,47,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,event,p2_q002,2,130,4,ATTACK_e1,3.134251624927856,53,1493,7,['max_silent_ticks'],4,64,"[{'command': 0, 'executed_loop': 194, 'age': 64}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_037,event,p1_q003,1,194,8,ATTACK_e3,1.973365042009391,31,1505,10,"['visible_enemies_changed', 'target_unavailable', 'max_silent_ticks']",4,49,"[{'command': 0, 'executed_loop': 243, 'age': 49}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_037,event,p2_q003,2,194,8,ATTACK_e3,3.079111290979199,56,1415,10,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold', 'max_silent_ticks']",4,73,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_037,event,p1_q004,1,243,11,ATTACK_e2,2.5878747920505702,43,1414,11,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'damage_threshold']",3,61,"[{'command': 0, 'executed_loop': 304, 'age': 61}]",accepted_pruned,True,False,True,True,False,False,1,1,0,False
+eval_037,event,p1_q005,1,304,15,ATTACK_e2,1.573750542011112,,1157,7,"['owned_roster_changed', 'damage_threshold', 'max_silent_ticks']",4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_037,script,p1_q001,1,64,0,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,script,p2_q001,2,64,0,ATTACK_e1,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,script,p1_q002,1,80,1,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q002,2,80,1,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q003,1,102,2,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q003,2,102,2,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q004,1,118,3,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q004,2,118,3,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q005,1,133,4,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q005,2,133,4,ATTACK_e1,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q006,1,149,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q006,2,149,5,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q007,1,165,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q007,2,165,6,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q008,1,180,7,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 183, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,script,p2_q008,2,180,7,ATTACK_e2,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 189, 'age': 9}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,script,p1_q009,1,192,8,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q009,2,192,8,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q010,1,213,9,ATTACK_e3,,,,,['script_check'],,5,"[{'command': 0, 'executed_loop': 218, 'age': 5}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,script,p2_q010,2,213,9,ATTACK_e3,,,,,['script_check'],,8,"[{'command': 0, 'executed_loop': 221, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_037,script,p1_q011,1,224,10,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q011,2,224,10,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q012,1,240,11,ATTACK_e3,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q012,2,240,11,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_037,script,p1_q013,1,261,12,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_037,script,p2_q013,2,261,12,ATTACK_e3,,,,,['script_check'],,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_009,dense,p1_q001,1,64,0,ATTACK_e1,1.753074667067267,30,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_009,dense,p2_q001,2,64,0,ATTACK_e1,2.527189207961783,46,1299,7,['first_query'],,60,"[{'command': 0, 'executed_loop': 125, 'age': 61}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_009,dense,p1_q002,1,106,2,MOVE_RIGHT,1.9549889579648152,30,1110,7,['dense_tick'],2,49,"[{'command': 0, 'executed_loop': 155, 'age': 49}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p2_q002,2,125,3,MOVE_RIGHT,2.4215566670754924,45,1078,7,['dense_tick'],3,56,"[{'command': 0, 'executed_loop': 181, 'age': 56}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p1_q003,1,155,5,CONTINUE,2.3279772910755128,38,1172,7,['dense_tick'],3,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p2_q003,2,181,7,CONTINUE,2.5803267079172656,43,1135,7,['dense_tick'],4,62,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p1_q004,1,213,9,MOVE_LEFT,2.4585339169716462,43,1110,7,['dense_tick'],4,57,"[{'command': 0, 'executed_loop': 270, 'age': 57}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p2_q004,2,243,11,CONTINUE,2.348615917027928,40,1078,7,['dense_tick'],4,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p1_q005,1,270,12,MOVE_LEFT,2.47591379203368,39,1110,7,['dense_tick'],3,60,"[{'command': 0, 'executed_loop': 331, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p2_q005,2,299,14,MOVE_UP,2.487806958029978,44,1104,7,['dense_tick'],3,58,"[{'command': 0, 'executed_loop': 357, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p1_q006,1,331,16,MOVE_RIGHT,2.3763124590041116,39,1110,7,['dense_tick'],4,58,"[{'command': 0, 'executed_loop': 389, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p2_q006,2,357,18,CONTINUE,2.490063125034794,44,1098,7,['dense_tick'],4,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p1_q007,1,389,20,MOVE_RIGHT,2.399312667082995,39,1130,7,['dense_tick'],4,57,"[{'command': 0, 'executed_loop': 447, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p2_q007,2,415,21,MOVE_DOWN,2.561561541049741,44,1124,7,['dense_tick'],3,60,"[{'command': 0, 'executed_loop': 475, 'age': 60}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p1_q008,1,447,23,CONTINUE,2.4789074170403183,41,1130,7,['dense_tick'],3,59,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p2_q008,2,475,25,CONTINUE,2.512912999955006,44,1098,7,['dense_tick'],4,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p1_q009,1,506,27,MOVE_UP,2.4568809169577435,42,1130,7,['dense_tick'],4,57,"[{'command': 0, 'executed_loop': 563, 'age': 57}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,dense,p2_q009,2,534,29,CONTINUE,2.528037542011589,44,1098,7,['dense_tick'],4,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p1_q010,1,563,31,CONTINUE,2.517514375038445,41,1130,7,['dense_tick'],4,60,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,dense,p2_q010,2,592,33,CONTINUE,2.520771584007889,18,1119,7,['dense_tick'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_009,script,p2_q001,2,64,0,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,script,p1_q001,1,64,0,ATTACK_e1,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,script,p2_q002,2,80,1,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q002,1,80,1,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p2_q003,2,101,2,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q003,1,101,2,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p2_q004,2,116,3,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q004,1,116,3,ATTACK_e1,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p2_q005,2,132,4,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q005,1,132,4,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p2_q006,2,148,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q006,1,148,5,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p2_q007,2,163,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q007,1,163,6,ATTACK_e1,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p2_q008,2,179,7,ATTACK_e3,,,,,['script_check'],,5,"[{'command': 0, 'executed_loop': 184, 'age': 5}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,script,p1_q008,1,179,7,ATTACK_e3,,,,,['script_check'],,8,"[{'command': 0, 'executed_loop': 187, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,script,p2_q009,2,196,8,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,script,p1_q009,1,196,8,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p1_q010,1,212,9,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 215, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,script,p1_q011,1,225,10,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p1_q012,1,243,11,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_009,script,p1_q013,1,261,12,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_009,event,p1_q001,1,64,0,ATTACK_e1,1.7389492499642074,30,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_009,event,p2_q001,2,64,0,ATTACK_e1,2.512060249922797,44,1299,7,['first_query'],,60,"[{'command': 0, 'executed_loop': 124, 'age': 60}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_009,event,p1_q002,1,106,2,MOVE_RIGHT,1.9338624579831958,30,1110,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed']",2,48,"[{'command': 0, 'executed_loop': 154, 'age': 48}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p2_q002,2,124,3,MOVE_RIGHT,2.425456333090551,38,1078,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed']",3,56,"[{'command': 0, 'executed_loop': 181, 'age': 57}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p1_q003,1,165,6,CONTINUE,1.90780491696205,31,1202,7,['max_silent_ticks'],4,46,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p2_q003,2,181,7,CONTINUE,2.554565334110521,44,1137,7,['max_silent_ticks'],4,62,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p1_q004,1,212,9,CONTINUE,2.4385413749841973,44,1110,7,['orders_completed'],3,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p2_q004,2,243,11,MOVE_LEFT,2.32588370796293,39,1078,7,"['orders_completed', 'max_silent_ticks']",4,57,"[{'command': 0, 'executed_loop': 300, 'age': 57}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p1_q005,1,272,13,MOVE_LEFT,2.3218430830165744,43,1110,7,['max_silent_ticks'],4,54,"[{'command': 0, 'executed_loop': 327, 'age': 55}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p2_q005,2,309,15,CONTINUE,1.9819612500723451,33,1124,7,['max_silent_ticks'],4,48,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p1_q006,1,336,17,CONTINUE,2.2474560829577968,37,1202,7,['max_silent_ticks'],4,52,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p2_q006,2,357,18,MOVE_RIGHT,2.5456517500570044,43,1078,7,['orders_completed'],3,62,"[{'command': 0, 'executed_loop': 420, 'age': 63}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p1_q007,1,389,20,CONTINUE,2.434545165975578,43,1110,7,['orders_completed'],3,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p2_q007,2,420,22,CONTINUE,2.3210925000021234,39,1078,7,['max_silent_ticks'],4,54,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p1_q008,1,449,24,MOVE_RIGHT,2.341668999986723,41,1123,7,['max_silent_ticks'],4,56,"[{'command': 0, 'executed_loop': 505, 'age': 56}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p2_q008,2,483,26,MOVE_LEFT,2.0716871669283137,37,1078,7,['max_silent_ticks'],4,49,"[{'command': 0, 'executed_loop': 532, 'age': 49}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_009,event,p1_q009,1,515,28,CONTINUE,2.1655402909964323,39,1202,11,['max_silent_ticks'],4,50,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p2_q009,2,548,30,CONTINUE,2.0623073340393603,33,1123,7,['max_silent_ticks'],4,49,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_009,event,p1_q010,1,566,31,MOVE_LEFT,2.5707412500632927,44,1110,7,['orders_completed'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_009,event,p2_q010,2,597,33,CONTINUE,2.4341481659794226,12,1078,7,['orders_completed'],3,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_017,event,p1_q001,1,64,0,ATTACK_e1,1.7585534579120576,30,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_017,event,p2_q001,2,64,0,ATTACK_e1,2.6667607499985024,50,1299,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_017,event,p1_q002,1,106,2,CONTINUE,2.0744071250082925,32,1110,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed']",2,50,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q002,2,126,3,MOVE_RIGHT,2.478941958048381,42,1078,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed']",3,60,"[{'command': 0, 'executed_loop': 186, 'age': 60}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,event,p1_q003,1,165,6,CONTINUE,2.108684166101739,38,1172,7,['max_silent_ticks'],4,48,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q003,2,186,7,CONTINUE,2.3214835840044543,37,1109,7,['max_silent_ticks'],4,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p1_q004,1,228,10,CONTINUE,1.9100656249793246,30,1172,7,['max_silent_ticks'],4,45,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q004,2,243,11,MOVE_RIGHT,2.5109267089283094,48,1078,7,"['orders_completed', 'max_silent_ticks']",4,60,"[{'command': 0, 'executed_loop': 304, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,event,p1_q005,1,288,14,CONTINUE,1.8220964589854702,31,1172,7,['max_silent_ticks'],4,46,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q005,2,304,15,CONTINUE,2.4175849170424044,42,1078,7,['max_silent_ticks'],4,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p1_q006,1,355,18,CONTINUE,1.5375803750939667,25,1172,7,['max_silent_ticks'],4,37,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q006,2,369,19,MOVE_RIGHT,2.204104832955636,39,1078,7,['max_silent_ticks'],4,51,"[{'command': 0, 'executed_loop': 421, 'age': 52}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,event,p1_q007,1,421,22,CONTINUE,1.541153666912578,24,1172,7,['max_silent_ticks'],4,36,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q007,2,436,23,CONTINUE,2.2189339590258896,37,1124,7,['max_silent_ticks'],4,53,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q008,2,489,26,CONTINUE,1.463083332986571,24,1078,7,['orders_completed'],3,37,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p1_q008,1,489,26,CONTINUE,2.2719915410270914,43,1172,7,['max_silent_ticks'],4,55,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p1_q009,1,545,30,CONTINUE,1.5865999580128118,25,1172,7,['max_silent_ticks'],4,37,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p2_q009,2,545,30,CONTINUE,2.2848023750120774,38,1078,7,['max_silent_ticks'],4,53,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,event,p1_q010,1,613,34,CONTINUE,1.5700658339774236,6,1172,7,['max_silent_ticks'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_017,event,p2_q010,2,613,34,CONTINUE,2.262974916025996,6,1078,7,['max_silent_ticks'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_017,dense,p1_q001,1,64,0,ATTACK_e1,1.7464216670487076,30,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_017,dense,p2_q001,2,64,0,ATTACK_e1,2.653995000058785,51,1299,7,['first_query'],,62,"[{'command': 0, 'executed_loop': 126, 'age': 62}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_017,dense,p1_q002,1,106,2,CONTINUE,2.0753973339451477,32,1110,7,['dense_tick'],2,50,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q002,2,126,3,MOVE_RIGHT,2.459824625053443,42,1078,7,['dense_tick'],3,57,"[{'command': 0, 'executed_loop': 183, 'age': 57}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,dense,p1_q003,1,156,5,CONTINUE,2.452933416934684,40,1172,7,['dense_tick'],3,59,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q003,2,183,7,CONTINUE,2.419985332991928,42,1109,7,['dense_tick'],4,58,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p1_q004,1,215,9,CONTINUE,2.4253187919966877,38,1172,7,['dense_tick'],4,57,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q004,2,241,11,MOVE_RIGHT,2.538892125012353,43,1078,7,['dense_tick'],4,61,"[{'command': 0, 'executed_loop': 302, 'age': 61}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,dense,p1_q005,1,272,13,CONTINUE,2.520687291980721,42,1172,7,['dense_tick'],4,60,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q005,2,302,14,MOVE_RIGHT,2.437877375050448,41,1078,7,['dense_tick'],3,57,"[{'command': 0, 'executed_loop': 359, 'age': 57}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,dense,p1_q006,1,333,16,CONTINUE,2.455212042084895,51,1172,7,['dense_tick'],3,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q006,2,359,18,MOVE_RIGHT,2.5384920419892296,42,1078,7,['dense_tick'],4,60,"[{'command': 0, 'executed_loop': 419, 'age': 60}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,dense,p1_q007,1,390,20,CONTINUE,2.5411527910036966,43,1172,7,['dense_tick'],4,60,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q007,2,419,22,MOVE_RIGHT,2.555817833985202,49,1078,7,['dense_tick'],4,63,"[{'command': 0, 'executed_loop': 482, 'age': 63}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,dense,p1_q008,1,450,24,CONTINUE,2.580050374963321,50,1172,7,['dense_tick'],4,62,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q008,2,482,26,CONTINUE,2.4092183749889955,42,1078,7,['dense_tick'],4,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p1_q009,1,512,28,CONTINUE,2.4381713749608025,50,1172,7,['dense_tick'],4,56,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q009,2,538,29,CONTINUE,2.5580250419443473,44,1078,7,['dense_tick'],3,59,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_017,dense,p1_q010,1,569,31,CONTINUE,2.5546032920246944,40,1172,7,['dense_tick'],3,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_017,dense,p2_q010,2,597,33,CONTINUE,2.5575983329908922,18,1078,7,['dense_tick'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_017,script,p1_q001,1,64,0,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,script,p2_q001,2,64,0,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,script,p1_q002,1,80,1,ATTACK_e1,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q002,2,80,1,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q003,1,101,2,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q003,2,101,2,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q004,1,117,3,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q004,2,117,3,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q005,1,132,4,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q005,2,132,4,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q006,1,148,5,ATTACK_e1,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q006,2,148,5,ATTACK_e1,,,,,['script_check'],,5,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q007,1,163,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q007,2,163,6,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q008,1,178,7,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q008,2,178,7,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q009,1,193,8,ATTACK_e1,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q009,2,193,8,ATTACK_e1,,,,,['script_check'],,5,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q010,1,213,9,ATTACK_e1,,,,,['script_check'],,4,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_017,script,p2_q010,2,213,9,ATTACK_e1,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 220, 'age': 7}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_017,script,p1_q011,1,229,10,ATTACK_e2,,,,,['script_check'],,2,"[{'command': 0, 'executed_loop': 232, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,script,p2_q011,2,229,10,ATTACK_e2,,,,,['script_check'],,5,"[{'command': 0, 'executed_loop': 235, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,script,p1_q012,1,243,11,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p2_q012,2,243,11,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q013,1,258,12,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 261, 'age': 3}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_017,script,p2_q013,2,258,12,ATTACK_e2,,,,,['script_check'],,6,[],discarded_no_live_assigned_units,True,False,True,True,True,False,0,0,0,False
+eval_017,script,p1_q014,1,274,13,ATTACK_e3,,,,,['script_check'],,2,"[{'command': 0, 'executed_loop': 277, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_017,script,p1_q015,1,291,14,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q016,1,309,15,ATTACK_e3,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q017,1,320,16,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q018,1,339,17,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_017,script,p1_q019,1,356,18,ATTACK_e3,,,,,['script_check'],,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_045,event,p2_q001,2,64,0,ATTACK_e1,1.6940627079457045,31,1299,7,['first_query'],,40,"[{'command': 0, 'executed_loop': 105, 'age': 41}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,event,p1_q001,1,64,0,ATTACK_e1,2.6670253339689225,50,1331,7,['first_query'],,64,"[{'command': 0, 'executed_loop': 130, 'age': 66}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,event,p2_q002,2,130,4,ATTACK_e1,1.8786189999664202,30,1424,10,['max_silent_ticks'],4,44,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,event,p1_q002,1,130,4,ATTACK_e1,3.0250778750050813,52,1490,7,['max_silent_ticks'],4,70,"[{'command': 0, 'executed_loop': 200, 'age': 70}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_045,event,p2_q003,2,200,8,ATTACK_e2,1.7209284579148516,,1329,7,"['visible_enemies_changed', 'target_unavailable', 'max_silent_ticks']",4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_045,event,p1_q003,1,200,8,ATTACK_e2,2.8277025000425056,,1451,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'max_silent_ticks']",4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_045,script,p2_q001,2,64,0,ATTACK_e3,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 67, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,script,p1_q001,1,64,0,ATTACK_e3,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,script,p2_q002,2,80,1,ATTACK_e3,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,script,p1_q002,1,80,1,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_045,script,p2_q003,2,99,2,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 102, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,script,p1_q003,1,99,2,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 105, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,script,p2_q004,2,114,3,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 117, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,script,p1_q004,1,114,3,ATTACK_e2,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 120, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,script,p2_q005,2,130,4,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,script,p1_q005,1,130,4,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_045,script,p2_q006,2,145,5,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,script,p1_q006,1,145,5,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_045,script,p2_q007,2,160,6,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,script,p1_q007,1,160,6,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_045,script,p2_q008,2,181,7,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,script,p1_q008,1,181,7,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_045,dense,p2_q001,2,64,0,ATTACK_e1,1.6796782499877736,30,1299,7,['first_query'],,41,"[{'command': 0, 'executed_loop': 105, 'age': 41}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,dense,p1_q001,1,64,0,ATTACK_e1,2.6551546670962125,45,1331,7,['first_query'],,58,"[{'command': 0, 'executed_loop': 122, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_045,dense,p2_q002,2,106,2,ATTACK_e1,2.2474226669874042,40,1424,10,['dense_tick'],2,54,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_045,dense,p1_q002,1,123,3,ATTACK_e1,3.3766198329394683,61,1513,10,['dense_tick'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_045,dense,p2_q003,2,160,6,ATTACK_e1,3.3708546669222414,24,1479,7,['dense_tick'],4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_013,script,p1_q001,1,64,0,ATTACK_e3,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 68, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,script,p2_q001,2,64,0,ATTACK_e3,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,script,p1_q002,1,81,1,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 84, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,script,p2_q002,2,81,1,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 89, 'age': 8}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,script,p1_q003,1,98,2,ATTACK_e1,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 101, 'age': 3}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,script,p2_q003,2,98,2,ATTACK_e1,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 104, 'age': 6}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,script,p1_q004,1,114,3,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 118, 'age': 4}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,script,p2_q004,2,114,3,ATTACK_e2,,,,,['script_check'],,7,"[{'command': 0, 'executed_loop': 121, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,script,p1_q005,1,130,4,ATTACK_e2,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_013,script,p2_q005,2,130,4,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_013,script,p1_q006,1,146,5,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_013,script,p2_q006,2,146,5,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_013,script,p1_q007,1,161,6,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_013,script,p2_q007,2,161,6,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_013,script,p1_q008,1,176,7,ATTACK_e2,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_013,script,p2_q008,2,176,7,ATTACK_e2,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_013,dense,p2_q001,2,64,0,ATTACK_e1,1.6814715830842033,24,1299,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,dense,p1_q001,1,64,0,ATTACK_e1,2.6709422500571236,45,1331,7,['first_query'],,55,[],fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,dense,p2_q002,2,106,2,ATTACK_e1,2.0397308750543743,31,1368,7,['dense_tick'],2,49,[],fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,dense,p1_q002,1,119,3,ATTACK_e2,3.057795250089839,54,1364,7,['dense_tick'],3,72,[],fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,dense,p2_q003,2,155,5,ATTACK_e2,2.902741582947783,54,1276,7,['dense_tick'],3,67,[],fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,dense,p1_q003,1,191,7,CONTINUE,2.672041374957189,55,1194,7,['dense_tick'],4,62,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q004,2,222,9,CONTINUE,2.6250819159904495,43,1131,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q004,1,253,11,CONTINUE,2.619525083922781,48,1194,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q005,2,283,13,CONTINUE,2.588482083985582,43,1131,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q005,1,314,15,CONTINUE,2.6183248329907656,48,1194,7,['dense_tick'],4,60,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q006,2,344,17,CONTINUE,2.605018625035882,43,1131,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q006,1,375,19,CONTINUE,2.62306700006593,42,1194,7,['dense_tick'],4,60,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q007,2,405,21,CONTINUE,2.5785694159567356,43,1131,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q007,1,436,23,CONTINUE,2.6169742919737473,48,1194,7,['dense_tick'],4,60,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q008,2,466,25,CONTINUE,2.593734332942404,43,1131,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q008,1,497,27,CONTINUE,2.622189333080314,43,1194,7,['dense_tick'],4,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q009,2,527,28,CONTINUE,2.568857833975926,43,1131,7,['dense_tick'],3,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q009,1,558,30,CONTINUE,2.57866745791398,42,1194,7,['dense_tick'],3,61,[],continued_without_command,False,False,False,False,False,False,0,0,0,False
+eval_013,dense,p2_q010,2,589,32,CONTINUE,2.5481151670683175,30,1131,7,['dense_tick'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_013,dense,p1_q010,1,619,34,CONTINUE,2.5874399159802124,,1194,7,['dense_tick'],4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_013,event,p1_q001,1,64,0,ATTACK_e1,1.7360912079457194,25,1331,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,event,p2_q001,2,64,0,ATTACK_e1,2.6679890420055017,45,1299,7,['first_query'],,61,"[{'command': 0, 'executed_loop': 125, 'age': 61}]",fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,event,p1_q002,1,106,2,ATTACK_e1,2.2565843750489876,37,1450,7,['visible_enemies_changed'],2,55,[],fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,event,p2_q002,2,125,3,ATTACK_e2,2.8872822499834,48,1266,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed']",3,66,"[{'command': 0, 'executed_loop': 192, 'age': 67}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_013,event,p1_q003,1,161,6,ATTACK_e2,2.844241500017233,49,1325,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'orders_completed', 'max_silent_ticks']",4,67,[],fallback_submitted,True,False,True,False,True,True,1,1,0,False
+eval_013,event,p2_q003,2,192,8,ATTACK_e2,2.9344377500237897,54,1253,7,['max_silent_ticks'],5,67,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_013,event,p1_q004,1,228,10,CONTINUE,2.7141201669583097,25,1240,7,"['visible_enemies_changed', 'target_unavailable', 'dispatch_failed', 'max_silent_ticks']",4,,[],discarded_after_terminal,False,True,False,False,False,False,0,0,0,False
+eval_013,event,p2_q004,2,259,12,ATTACK_e2,2.790566375013441,,1276,7,['max_silent_ticks'],4,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_021,script,p2_q001,2,64,0,ATTACK_e2,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 67, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,script,p1_q001,1,64,0,ATTACK_e2,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 71, 'age': 7}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,script,p2_q002,2,85,1,ATTACK_e3,,,,,['script_check'],,3,"[{'command': 0, 'executed_loop': 88, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,script,p1_q002,1,85,1,ATTACK_e3,,,,,['script_check'],,6,"[{'command': 0, 'executed_loop': 91, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,script,p2_q003,2,100,2,ATTACK_e3,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q003,1,100,2,ATTACK_e3,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q004,2,118,3,ATTACK_e1,,,,,['script_check'],,2,"[{'command': 0, 'executed_loop': 121, 'age': 3}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,script,p1_q004,1,118,3,ATTACK_e1,,,,,['script_check'],,5,"[{'command': 0, 'executed_loop': 124, 'age': 6}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,script,p2_q005,2,133,4,ATTACK_e1,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q005,1,133,4,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q006,2,148,5,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q006,1,148,5,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q007,2,163,6,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q007,1,163,6,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q008,2,178,7,ATTACK_e1,,,,,['script_check'],,2,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q008,1,178,7,ATTACK_e1,,,,,['script_check'],,5,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q009,2,192,8,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q009,1,192,8,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q010,2,212,9,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q010,1,212,9,ATTACK_e1,,,,,['script_check'],,6,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,script,p2_q011,2,227,10,ATTACK_e1,,,,,['script_check'],,3,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,script,p1_q011,1,227,10,ATTACK_e1,,,,,['script_check'],,7,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,event,p2_q001,2,64,0,ATTACK_e1,1.7590114580234513,30,1299,7,['first_query'],,42,"[{'command': 0, 'executed_loop': 107, 'age': 43}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,event,p1_q001,1,64,0,ATTACK_e1,2.7451587499817833,40,1331,7,['first_query'],,58,"[{'command': 0, 'executed_loop': 122, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,event,p1_q002,1,122,3,ATTACK_e1,1.9351651669712737,31,1523,7,['visible_enemies_changed'],3,46,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,event,p2_q002,2,122,3,ATTACK_e1,2.944093917030841,52,1372,7,['visible_enemies_changed'],3,70,[],continued_without_command,True,False,False,False,False,False,0,0,1,False
+eval_021,event,p1_q003,1,177,7,ATTACK_e1,2.1535610830178484,36,1456,7,['max_silent_ticks'],4,50,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,event,p2_q003,2,192,8,ATTACK_e1,3.0714249999728054,47,1390,7,['max_silent_ticks'],5,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_021,event,p1_q004,1,228,10,ATTACK_e1,3.1388419589493424,18,1437,7,['damage_threshold'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_021,dense,p2_q001,2,64,0,ATTACK_e1,1.6926752500003204,30,1299,7,['first_query'],,40,"[{'command': 0, 'executed_loop': 106, 'age': 42}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,dense,p1_q001,1,64,0,ATTACK_e1,2.6637782079633325,39,1331,7,['first_query'],,58,"[{'command': 0, 'executed_loop': 122, 'age': 58}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,dense,p2_q002,2,106,2,ATTACK_e2,2.2947845000308007,38,1500,7,['dense_tick'],2,52,"[{'command': 0, 'executed_loop': 158, 'age': 52}]",accepted,True,False,False,False,False,False,1,1,0,False
+eval_021,dense,p1_q002,1,122,3,ATTACK_e1,3.286347375018522,60,1524,7,['dense_tick'],3,75,[],continued_without_command,True,False,False,False,False,False,0,0,2,False
+eval_021,dense,p2_q003,2,158,5,ATTACK_e1,3.27889887499623,39,1385,7,['dense_tick'],3,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False
+eval_021,dense,p1_q003,1,197,8,ATTACK_e1,3.0656933749560267,,1334,7,['dense_tick'],5,,[],discarded_after_terminal,True,True,False,False,False,False,0,0,0,False

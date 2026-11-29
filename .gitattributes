@@ -1,0 +1,8 @@
+# Preserve published evidence hashes across checkouts.
+code/studies/inference/** -text
+code/studies/inference/results/*.csv whitespace=cr-at-eol
+code/studies/inference/results/*.svg -whitespace
+
+code/studies/realtime/**/games.csv -text whitespace=cr-at-eol
+code/studies/realtime/**/pairs.csv -text whitespace=cr-at-eol
+code/studies/realtime/**/responses.csv -text whitespace=cr-at-eol

@@ -1,0 +1,17 @@
+**
+!Dockerfile
+!.dockerignore
+!pyproject.toml
+!uv.lock
+!bootstrap.py
+!arena/
+!arena/*.py
+!third_party/
+!third_party/alignmutex/
+!third_party/alignmutex/alignmutex.c
+!third_party/alignmutex/LICENSE
+!third_party/alignmutex/NOTICE
+!third_party/alignmutex/source.json
+!scripts/
+!scripts/alignmutex-test.c
+!scripts/container-entrypoint

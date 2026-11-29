@@ -1,0 +1,44 @@
+{
+  "selection": "First model request in the registered context/method order, then saved response order, whose intended target was unavailable at validation. Illustrative, not an additional game.",
+  "source_game": "campaign_03/evaluation/eval_025/dense",
+  "controller": 2,
+  "request": "p2_q003",
+  "choice": "ATTACK_e1",
+  "source_frame_loop": 169,
+  "source_unit_ids": [
+    "e1",
+    "e2",
+    "e3",
+    "f1"
+  ],
+  "response_seconds": 3.315601291018538,
+  "validation_loop": 240,
+  "source_age_loops": 71,
+  "unavailable_actors": [
+    "f1"
+  ],
+  "unavailable_targets": [
+    "e1"
+  ],
+  "native_deaths_already_observed": [
+    "e1",
+    "f1"
+  ],
+  "status": "discarded_no_live_assigned_units",
+  "native_commands_sent": 0,
+  "next_frame_loop": 242,
+  "next_frame_unit_ids": [
+    "e2",
+    "e3"
+  ],
+  "original_files": {
+    "source.png": "campaign_03/evaluation/eval_025/dense/p2_0019.png",
+    "next_frame.png": "campaign_03/evaluation/eval_025/dense/p2_0032.png",
+    "model_response.json": "campaign_03/evaluation/eval_025/dense/model_requests/p2_169_750161557744708.json"
+  },
+  "file_sha256": {
+    "source.png": "b3c319e265cb08161c858ff25857c2c1ffdd4a748dc9c2fe3ab7c6e18db91244",
+    "next_frame.png": "44e43752469bf3c9e66a965bb0214ec13f6b02146d30bbf037bb358375811b0f",
+    "model_response.json": "3406d9e788e0913a371fbea285fb96e4f3a334f9aed8c8ca5d8b6d11e469e3b8"
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+*.egg-info/
+assets/
+runs/
+.DS_Store
+*.SC2Replay
+*.SC2Map
+*.so
+*.pt
+*.safetensors
+!demo/**/match.SC2Replay

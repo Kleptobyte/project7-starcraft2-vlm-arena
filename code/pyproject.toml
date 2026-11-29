@@ -1,0 +1,25 @@
+[project]
+name = "sc2-arena"
+version = "0.1.0"
+description = "Headless StarCraft II squad control with scripted, vision-language and RL interfaces"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+  "pysc2==4.0.0",
+  "protobuf==3.20.3",
+  "numpy==1.26.4",
+  "s2clientprotocol==5.0.12.91115.0",
+  "Pillow==11.3.0",
+  "pydantic==2.14.1",
+  "dm-env==1.6",
+  "absl-py==2.5.1",
+]
+
+[dependency-groups]
+dev = ["pytest==8.4.2"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "arena"]

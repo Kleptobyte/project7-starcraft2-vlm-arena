@@ -1,0 +1,26 @@
+{
+ "game_seconds": 289.6,
+ "minerals": 195,
+ "supply_used": 47,
+ "supply_cap": 47,
+ "workers": 13,
+ "marines": 34,
+ "barracks": 5,
+ "barracks_building": 0,
+ "depots": 4,
+ "command_centers": 1,
+ "enemies_visible": 5,
+ "enemies_near_base": 0,
+ "enemy_units_destroyed": 50,
+ "lost": {
+  "workers": 0,
+  "marines": 0,
+  "buildings": 0
+ },
+ "attacking": true,
+ "priority": "ATTACK",
+ "type": "result",
+ "result": "victory",
+ "wall_seconds": 147.0,
+ "game_loops": 6488
+}

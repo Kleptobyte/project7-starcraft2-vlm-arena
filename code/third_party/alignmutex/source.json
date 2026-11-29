@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/JustinAWei/local-play-bootstrap",
+  "pull_request": "https://github.com/aiarena/local-play-bootstrap/pull/22",
+  "commit": "7a845fdd2d1d3b20647cb46a4436485fc0c68e4f",
+  "license": "GPL-3.0",
+  "modifications": false,
+  "files": [
+    {
+      "file": "alignmutex.c",
+      "url": "https://raw.githubusercontent.com/JustinAWei/local-play-bootstrap/7a845fdd2d1d3b20647cb46a4436485fc0c68e4f/apple-silicon/alignmutex.c",
+      "sha256": "a00acfd0288c636d7bd7e8aeb37768afdfe7b29c7e135ea931a0b1489e4c03dd",
+      "bytes": 5969
+    },
+    {
+      "file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/JustinAWei/local-play-bootstrap/7a845fdd2d1d3b20647cb46a4436485fc0c68e4f/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    }
+  ]
+}

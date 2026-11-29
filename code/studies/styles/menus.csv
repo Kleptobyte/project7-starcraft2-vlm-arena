@@ -1,0 +1,15 @@
+style,enemy_on_menu,choice,replies
+none,0,CONTINUE,114
+none,0,MOVE,94
+none,1,ATTACK,420
+none,1,CONTINUE,17
+rush,0,CONTINUE,233
+rush,0,HOLD,2
+rush,0,MOVE,228
+rush,0,RETREAT,45
+rush,1,ATTACK,853
+rush,1,CONTINUE,14
+turtle,0,CONTINUE,221
+turtle,0,MOVE,343
+turtle,1,ATTACK,810
+turtle,1,CONTINUE,30
